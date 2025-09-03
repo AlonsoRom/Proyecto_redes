@@ -34,7 +34,6 @@ def main():
                         break
                     f.write(data)
 
-            print("Archivo recibido exitosamente.")
 
             # Leer e imprimir el contenido del archivo recibido
             print("\n--- Contenido del archivo recibido ---")
@@ -44,6 +43,8 @@ def main():
                     print(contenido)
             except Exception as e:
                 print(f"No se pudo leer el archivo como texto: {e}")
+
+            print("Archivo recibido exitosamente.")
 
 
 if __name__ == "__main__":
